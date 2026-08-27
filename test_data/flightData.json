@@ -1,0 +1,11 @@
+{
+    "from" : "Hyderabad",
+    "to"   : "Mumbai",
+    "date" : "07 December 2026",
+    "travellers" :{
+        "adults" : 3,
+        "children" : 1,
+        "infants" : 1
+
+    }
+}
